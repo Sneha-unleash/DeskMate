@@ -1,6 +1,6 @@
 export const BOOKING_URL = 'https://cal.com/sneha-3h4xss/20min-intro-call';
 
-export const BUSINESS_NAME = 'Darline';
+export const BUSINESS_NAME = 'DeskMate';
 export const FOUNDER_NAME = 'Sneha Bhave';
 export const FOUNDER_FIRST_NAME = 'Sneha';
 export const CITY = 'Jeddah';
@@ -140,20 +140,20 @@ export const WHAT_CHANGES_CARDS: ChangeCardItem[] = [
   {
     id: 'answers',
     icon: 'moon',
-    heading: 'You stop losing late-night guests to booking sites',
-    body: 'When a guest visits your website at night with room questions, they get clear answers right away instead of leaving for an outside booking app.',
+    heading: 'You stop losing late guests to commission sites',
+    body: 'When a guest visits your website at any hour with room questions, they get clear answers right away and book directly with you instead of a commission site.',
   },
   {
     id: 'requests',
     icon: 'calendar',
-    heading: 'Your front desk wakes up to clear booking requests',
-    body: 'Instead of scattered missed messages, your team gets the guest name, dates, unit choice, and contact details ready to confirm.',
+    heading: 'Your front desk wakes up to direct bookings',
+    body: 'Instead of losing after-hours inquiries, your team gets the guest name, dates, room choice, and contact details ready to confirm.',
   },
   {
     id: 'control',
     icon: 'shield',
     heading: 'You check every answer before it goes live',
-    body: 'You answer a few straightforward questions about your rooms once, review how the assistant replies, and we handle the rest.',
+    body: 'You answer a few straightforward questions about your rooms once, review how the chatbot replies, and we handle the rest.',
   },
 ];
 
@@ -171,14 +171,14 @@ export interface SampleBuildItem {
 export const SAMPLE_BUILDS: SampleBuildItem[] = [
   {
     id: 'build-answers',
-    title: 'Night room answers on your website',
+    title: 'Room answers at any hour on your website',
     whatYouGet:
-      'A website assistant trained on your exact room types, parking rules, family policies, and check-in hours.',
+      'A website chatbot trained on your exact room types, parking rules, family policies, and check-in hours.',
     whatChanges:
-      'Guests get immediate answers when your desk is closed, so they stay on your site instead of searching a booking platform.',
+      'Guests get clear answers when your front desk is busy or offline, so they stay on your site instead of leaving for a commission platform.',
     imageSrc: '/work-1.jpg',
     imageAlt:
-      'A receptionist smiling at a smartphone behind a travertine front desk inside a Jeddah serviced apartment lobby.',
+      'A receptionist smiling at a smartphone behind a travertine front desk inside a Jeddah boutique hotel lobby.',
     notificationTitle: 'Night reply sent',
     notificationBody: '2-bedroom suite and midnight check-in details answered.',
   },
@@ -237,11 +237,11 @@ export const HOW_IT_WORKS_STEPS: HowItWorksStep[] = [
 export const AUDIT_CALL_TAKEAWAYS: { title: string; body: string }[] = [
   {
     title: 'Where you lose guests today',
-    body: 'A clear look at the night questions and booking steps pushing visitors toward third-party platforms.',
+    body: 'A clear look at the late-hour room questions and booking steps pushing visitors toward commission sites.',
   },
   {
     title: 'What to automate first',
-    body: 'The exact room answers and booking request flow that fit your property and front desk.',
+    body: 'The exact room answers and direct booking flow that fit your boutique hotel or serviced apartments.',
   },
   {
     title: 'A clear price for your business',
@@ -260,7 +260,7 @@ export const FAQ_ITEMS: FaqItem[] = [
     id: 'who',
     question: 'Who is this for?',
     answer:
-      'Darline works with hotels and serviced apartments in Jeddah that want guests to book directly instead of leaving for booking sites at night.',
+      'DeskMate works with boutique hotels and serviced apartments in Jeddah that want late guests to book directly instead of using commission sites.',
   },
   {
     id: 'cost',
@@ -272,7 +272,7 @@ export const FAQ_ITEMS: FaqItem[] = [
     id: 'setup',
     question: 'What do you set up?',
     answer:
-      'We set up the Night Booking Fix: a website and WhatsApp assistant that answers your guests’ room questions at night and collects direct booking requests for your front desk.',
+      'We set up the Night Booking Fix: a website chatbot that answers your guests’ room questions and takes direct bookings at any hour, connected to your WhatsApp.',
   },
   {
     id: 'start',

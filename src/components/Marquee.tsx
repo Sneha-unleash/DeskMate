@@ -137,7 +137,7 @@ export function Marquee() {
 
   return (
     <section
-      aria-label="What Darline sets up"
+      aria-label="What DeskMate sets up"
       onMouseEnter={() => setIsHovered(true)}
       onMouseLeave={() => setIsHovered(false)}
       className="w-full bg-[#091C16] border-y border-white/10 py-8 sm:py-10 overflow-hidden select-none"

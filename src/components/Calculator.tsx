@@ -50,7 +50,7 @@ export function Calculator() {
                     step={5}
                     value={monthlyInquiries}
                     onChange={(e) => setMonthlyInquiries(Number(e.target.value))}
-                    className="darline-slider"
+                    className="deskmate-slider"
                   />
                 </div>
 
@@ -61,7 +61,7 @@ export function Calculator() {
                       htmlFor="share-slider"
                       className="text-base font-semibold text-[#0F2A22]"
                     >
-                      Guests who leave for a booking site without a quick reply
+                      Guests who leave for a commission site without a quick reply
                     </label>
                     <span className="font-heading text-lg font-bold text-[#0F2A22] tabular-nums shrink-0">
                       {missedShare}%
@@ -75,7 +75,7 @@ export function Calculator() {
                     step={5}
                     value={missedShare}
                     onChange={(e) => setMissedShare(Number(e.target.value))}
-                    className="darline-slider"
+                    className="deskmate-slider"
                   />
                 </div>
 
@@ -100,7 +100,7 @@ export function Calculator() {
                     step={100}
                     value={averageBookingSar}
                     onChange={(e) => setAverageBookingSar(Number(e.target.value))}
-                    className="darline-slider"
+                    className="deskmate-slider"
                   />
                 </div>
               </div>

@@ -1,5 +1,5 @@
 {
-  "name": "Darline",
+  "name": "DeskMate",
   "description": "The Night Booking Fix for hotels and serviced apartments in Jeddah. Answer room questions at night and capture direct booking requests.",
   "requestFramePermissions": [],
   "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]

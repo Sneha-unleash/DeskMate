@@ -113,14 +113,14 @@ export default function App() {
                 </div>
 
                 <WordReveal
-                  text="Stop losing late-night guests to booking sites."
+                  text="Stop losing late guests to commission sites."
                   as="h1"
                   immediate
                   className="text-4xl sm:text-5xl lg:text-[58px] font-bold leading-[1.06] text-[#F4F2EC] max-w-2xl"
                 />
 
                 <p className="text-base sm:text-lg text-[#F4F2EC]/85 leading-relaxed max-w-xl">
-                  We set up the Night Booking Fix on your website and WhatsApp so every room question gets answered at night and direct booking requests come straight to you.
+                  We set up the Night Booking Fix for boutique hotels and serviced apartments: a website chatbot that answers room questions and takes bookings at any hour so guests book directly with you.
                 </p>
 
                 <div className="pt-2 space-y-3">
@@ -320,7 +320,7 @@ export default function App() {
                     </div>
 
                     <p className="text-base sm:text-lg text-[#0F2A22]/85 leading-relaxed max-w-xl">
-                      We help hotels and serviced apartments in {CITY} answer room questions at night and collect direct booking requests on WhatsApp.
+                      We help hotels and serviced apartments in {CITY} answer room questions and take direct bookings at any hour so late guests book with you, not a commission site.
                     </p>
 
                     <div className="pt-2">
